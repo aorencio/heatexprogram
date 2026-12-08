@@ -1,78 +1,711 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.heatexprogram.com/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/"/>
   </url>
   <url>
-    <loc>https://www.heatexprogram.com/steam-surface-condenser-design-software.html</loc>
-    <lastmod>2026-10-04</lastmod>
+    <loc>https://www.heatexprogram.com/es/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/"/>
   </url>
   <url>
-    <loc>https://www.heatexprogram.com/deaerator-design-software.html</loc>
-    <lastmod>2026-10-04</lastmod>
+    <loc>https://www.heatexprogram.com/fr/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/"/>
   </url>
   <url>
-    <loc>https://www.heatexprogram.com/steam-surface-condenser-performance-software.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://www.heatexprogram.com/de/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/"/>
   </url>
   <url>
-    <loc>https://www.heatexprogram.com/dual-pressure-condenser-design-software.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://www.heatexprogram.com/zh/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/"/>
   </url>
   <url>
     <loc>https://www.heatexprogram.com/condenser-revamping-software.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/condenser-revamping-software.html"/>
   </url>
   <url>
-    <loc>https://www.heatexprogram.com/feedwater-heater-design-software.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://www.heatexprogram.com/es/condenser-revamping-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/condenser-revamping-software.html"/>
   </url>
   <url>
-    <loc>https://www.heatexprogram.com/feedwater-heater-performance-software.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://www.heatexprogram.com/fr/condenser-revamping-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/condenser-revamping-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/de/condenser-revamping-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/condenser-revamping-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/zh/condenser-revamping-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/condenser-revamping-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/condenser-revamping-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/deaerator-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/deaerator-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/es/deaerator-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/deaerator-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/fr/deaerator-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/deaerator-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/de/deaerator-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/deaerator-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/zh/deaerator-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/deaerator-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/deaerator-design-software.html"/>
   </url>
   <url>
     <loc>https://www.heatexprogram.com/desuperheater-design-software.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/desuperheater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/es/desuperheater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/desuperheater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/fr/desuperheater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/desuperheater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/de/desuperheater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/desuperheater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/zh/desuperheater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/desuperheater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/desuperheater-design-software.html"/>
   </url>
   <url>
     <loc>https://www.heatexprogram.com/district-heating-heater-design-software.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/district-heating-heater-design-software.html"/>
   </url>
   <url>
-    <loc>https://www.heatexprogram.com/natural-gas-heater-design-software.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://www.heatexprogram.com/es/district-heating-heater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/district-heating-heater-design-software.html"/>
   </url>
   <url>
-    <loc>https://www.heatexprogram.com/steam-transformer-design-software.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://www.heatexprogram.com/fr/district-heating-heater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/district-heating-heater-design-software.html"/>
   </url>
   <url>
-    <loc>https://www.heatexprogram.com/water-heat-exchanger-design-software.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <loc>https://www.heatexprogram.com/de/district-heating-heater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/district-heating-heater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/zh/district-heating-heater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/district-heating-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/district-heating-heater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/dual-pressure-condenser-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/dual-pressure-condenser-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/es/dual-pressure-condenser-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/dual-pressure-condenser-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/fr/dual-pressure-condenser-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/dual-pressure-condenser-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/de/dual-pressure-condenser-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/dual-pressure-condenser-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/zh/dual-pressure-condenser-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/dual-pressure-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/dual-pressure-condenser-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/feedwater-heater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/feedwater-heater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/es/feedwater-heater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/feedwater-heater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/fr/feedwater-heater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/feedwater-heater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/de/feedwater-heater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/feedwater-heater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/zh/feedwater-heater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/feedwater-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/feedwater-heater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/feedwater-heater-performance-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/feedwater-heater-performance-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/es/feedwater-heater-performance-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/feedwater-heater-performance-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/fr/feedwater-heater-performance-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/feedwater-heater-performance-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/de/feedwater-heater-performance-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/feedwater-heater-performance-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/zh/feedwater-heater-performance-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/feedwater-heater-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/feedwater-heater-performance-software.html"/>
   </url>
   <url>
     <loc>https://www.heatexprogram.com/inline-feedwater-heaters-performance-software.html</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/inline-feedwater-heaters-performance-software.html"/>
   </url>
   <url>
-    <loc>https://www.heatexprogram.com/pdfs/Steam%20Surface%20Condenser.pdf</loc>
+    <loc>https://www.heatexprogram.com/es/inline-feedwater-heaters-performance-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/inline-feedwater-heaters-performance-software.html"/>
   </url>
   <url>
-    <loc>https://www.heatexprogram.com/pdfs/Steam%20Surface%20Condenser%20Perfomance.pdf</loc>
+    <loc>https://www.heatexprogram.com/fr/inline-feedwater-heaters-performance-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/inline-feedwater-heaters-performance-software.html"/>
   </url>
   <url>
-    <loc>https://www.heatexprogram.com/pdfs/Dual%20Pressure%20Condenser.pdf</loc>
+    <loc>https://www.heatexprogram.com/de/inline-feedwater-heaters-performance-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/inline-feedwater-heaters-performance-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/zh/inline-feedwater-heaters-performance-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/inline-feedwater-heaters-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/inline-feedwater-heaters-performance-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/natural-gas-heater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/natural-gas-heater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/es/natural-gas-heater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/natural-gas-heater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/fr/natural-gas-heater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/natural-gas-heater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/de/natural-gas-heater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/natural-gas-heater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/zh/natural-gas-heater-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/natural-gas-heater-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/natural-gas-heater-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/steam-surface-condenser-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-surface-condenser-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/es/steam-surface-condenser-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-surface-condenser-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/fr/steam-surface-condenser-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-surface-condenser-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/de/steam-surface-condenser-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-surface-condenser-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/zh/steam-surface-condenser-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-surface-condenser-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-surface-condenser-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/steam-surface-condenser-performance-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-surface-condenser-performance-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/es/steam-surface-condenser-performance-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-surface-condenser-performance-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/fr/steam-surface-condenser-performance-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-surface-condenser-performance-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/de/steam-surface-condenser-performance-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-surface-condenser-performance-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/zh/steam-surface-condenser-performance-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-surface-condenser-performance-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-surface-condenser-performance-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/steam-transformer-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-transformer-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/es/steam-transformer-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-transformer-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/fr/steam-transformer-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-transformer-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/de/steam-transformer-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-transformer-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/zh/steam-transformer-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/steam-transformer-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/steam-transformer-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/water-heat-exchanger-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/water-heat-exchanger-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/es/water-heat-exchanger-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/water-heat-exchanger-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/fr/water-heat-exchanger-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/water-heat-exchanger-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/de/water-heat-exchanger-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/water-heat-exchanger-design-software.html"/>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/zh/water-heat-exchanger-design-software.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.heatexprogram.com/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.heatexprogram.com/es/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.heatexprogram.com/fr/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.heatexprogram.com/de/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.heatexprogram.com/zh/water-heat-exchanger-design-software.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.heatexprogram.com/water-heat-exchanger-design-software.html"/>
   </url>
   <url>
     <loc>https://www.heatexprogram.com/pdfs/Condenser%20Revamping.pdf</loc>
   </url>
   <url>
-    <loc>https://www.heatexprogram.com/pdfs/Feedwater%20Heater.pdf</loc>
-  </url>
-  <url>
-    <loc>https://www.heatexprogram.com/pdfs/Feedwater%20Heater%20Performance.pdf</loc>
+    <loc>https://www.heatexprogram.com/pdfs/Deaerator.pdf</loc>
   </url>
   <url>
     <loc>https://www.heatexprogram.com/pdfs/Desuperheater.pdf</loc>
@@ -81,18 +714,30 @@
     <loc>https://www.heatexprogram.com/pdfs/District%20Heating.pdf</loc>
   </url>
   <url>
+    <loc>https://www.heatexprogram.com/pdfs/Dual%20Pressure%20Condenser.pdf</loc>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/pdfs/Feedwater%20Heater%20Performance.pdf</loc>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/pdfs/Feedwater%20Heater.pdf</loc>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/pdfs/In-line%20Feedwater%20Heaters%20Performance.pdf</loc>
+  </url>
+  <url>
     <loc>https://www.heatexprogram.com/pdfs/Natural%20Gas%20Heater.pdf</loc>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/pdfs/Steam%20Surface%20Condenser%20Perfomance.pdf</loc>
+  </url>
+  <url>
+    <loc>https://www.heatexprogram.com/pdfs/Steam%20Surface%20Condenser.pdf</loc>
   </url>
   <url>
     <loc>https://www.heatexprogram.com/pdfs/Steam%20Transformer.pdf</loc>
   </url>
   <url>
     <loc>https://www.heatexprogram.com/pdfs/Water%20Heat%20Exchanger.pdf</loc>
-  </url>
-  <url>
-    <loc>https://www.heatexprogram.com/pdfs/Deaerator.pdf</loc>
-  </url>
-  <url>
-    <loc>https://www.heatexprogram.com/pdfs/In-line%20Feedwater%20Heaters%20Performance.pdf</loc>
   </url>
 </urlset>
